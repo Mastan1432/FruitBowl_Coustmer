@@ -1,0 +1,41 @@
+.nav-container {
+    width: 100%;
+  display: flex;
+
+  align-items: center;
+  justify-content: space-around;
+  padding: 17px 0 17px 0;
+
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.516);
+  z-index: 100;
+}
+
+.logo{
+    padding: 0;
+    margin: 0;
+    max-height: 48px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+
+}
+.logo img{
+    max-width: 60px;
+    max-height: 80px;
+
+}
+
+.nav-options {
+  display: flex;
+  gap: clamp(2rem, 10vw, 8rem);
+}
+
+.nav-options a {
+  text-decoration: none;
+  font-weight: 600;
+  color: black;
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+}
